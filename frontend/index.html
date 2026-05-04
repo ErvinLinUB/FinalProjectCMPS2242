@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Belize Holidays 2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Belize Holidays 2026</h1>
+      <p class="subtitle">Public and Bank Holidays</p>
+    </header>
+
+    <!-- Today card -->
+    <div class="today-card" id="today-card">
+      <p class="loading">Loading...</p>
+    </div>
+
+    <!-- Button grid -->
+    <div class="btn-grid">
+      <button class="btn" onclick="load('all')">All Holidays</button>
+      <button class="btn" onclick="load('current-month')">This Month</button>
+      <button class="btn" onclick="load('next-month')">Next Month</button>
+      <button class="btn" onclick="load('next')">Next Holiday</button>
+      <button class="btn" onclick="load('occasions')">All Occasions</button>
+      <button class="btn" onclick="load('dates')">All Dates</button>
+      <button class="btn" onclick="load('days')">All Days</button>
+    </div>
+
+    <!-- Results panel -->
+    <div class="results" id="results">
+      <p class="placeholder">Select an option above to view holidays.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
